@@ -1,0 +1,74 @@
+# --- Binarios e temporarios do auto-provisioning (FFmpeg) ---
+ffmpeg.exe
+ffprobe.exe
+ffplay.exe
+ffmpeg_temp.zip
+
+# --- Pasta de versoes antigas (nao publicar) ---
+old/
+Old/
+
+# --- Midias baixadas / geradas ---
+*.mp4
+*.mp3
+*.webm
+*.m4a
+*.mkv
+*.wav
+*.flac
+*.opus
+*.ogg
+*.avi
+*.mov
+*.part
+*.ytdl
+*.temp
+*.info.json
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyc
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# --- Build / empacotamento (PyInstaller etc.) ---
+build/
+dist/
+*.spec
+*.exe
+
+# --- Segredos e credenciais ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+id_rsa*
+id_ed25519*
+cookies.txt
+*cookies*.txt
+
+# --- Logs ---
+*.log
+
+# --- Relatorios intermediarios da fabrica (nao publicar) ---
+.factory/
+
+# --- IDE / editor ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- SO ---
+.DS_Store
+Thumbs.db
+desktop.ini
